@@ -1,0 +1,65 @@
+{
+    "displayName": "MacroData Refinement",
+    "uuid": "093a69b6-22cc-48b2-a1b5-0e952afbed36",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+        "emery",
+        "gabbro"
+    ],
+    "watchapp": {
+        "watchface": true
+    },
+    "messageKeys": {
+        "LOCATION": 10000,
+        "TEMPERATURE": 10001,
+        "REQUEST_WEATHER": 10002
+    },
+    "resources": {
+        "media": [
+            {
+                "type": "font",
+                "name": "FONT_TIME_30",
+                "file": "fonts/NotoSans-Medium-digits.ttf",
+                "characterRegex": "[0-9]"
+            },
+            {
+                "type": "font",
+                "name": "FONT_TIME_36",
+                "file": "fonts/NotoSans-Medium-digits.ttf",
+                "characterRegex": "[0-9]"
+            },
+            {
+                "type": "font",
+                "name": "FONT_TIME_44",
+                "file": "fonts/NotoSans-Medium-digits.ttf",
+                "characterRegex": "[0-9]"
+            },
+            {
+                "type": "font",
+                "name": "FONT_TIME_52",
+                "file": "fonts/NotoSans-Medium-digits.ttf",
+                "characterRegex": "[0-9]"
+            }
+        ]
+    },
+    "usesPermissions": [
+        {
+            "name": "Location",
+            "reason": "To show your location and weather on the watchface",
+            "required": false
+        }
+    ],
+    "name": "lumon",
+    "shortName": "MacroData Refinement",
+    "longName": "MacroData Refinement",
+    "versionLabel": "1.0.0",
+    "companyName": "Alexander Welst",
+    "manifestVersion": 2,
+    "appKeys": {
+        "LOCATION": 10000,
+        "TEMPERATURE": 10001,
+        "REQUEST_WEATHER": 10002
+    },
+    "capabilities": []
+}
